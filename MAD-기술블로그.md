@@ -8,7 +8,6 @@
 
 2019.04.01 
 
-`화면구성 및 API 논의 : 
-1. 로그인(SNS 검토), 
+`화면구성 및 API 논의 : <br> 1. 로그인(SNS 검토), 
 2. 게시글(CRUD, lis t{ likes, reg_date, update_date , user, title, contents, hashtag }), 
 3. 검색(title, contents, user, hashtag), 해시태그 차트(list, count)`

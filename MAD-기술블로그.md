@@ -5,9 +5,6 @@
 ### 2019.04.01 
 
 서버/클라이언트 구성 및 깃 컴플릭트 해결(readme.md, .gitignore).
-
-### 2019.04.01 
-
 화면구성 및 API 논의 : 
 1. 로그인 ( SNS 검토 )
 2. 게시글 ( CRUD, list - likes, reg_date, update_date , user, title, contents, hashtag )

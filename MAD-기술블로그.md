@@ -12,10 +12,13 @@
 3. 검색 ( title, contents, user, hashtag ), 해시태그 차트( list, count )
 
 ### 2010.04.04
+
 공통 : 폴더 구성 완료
+
 client : 
 1.
 2.
+
 server : 
 1. heroku 환경설정
 2. Database 생성 (clearDB)

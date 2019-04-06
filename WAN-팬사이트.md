@@ -6,4 +6,8 @@
  3. react props, state 학습
 참고사이트 : https://academy.nomadcoders.co
 
+4.06
+1. 프로젝트 기본 세팅 및 페이지 띄움
+2. 프로젝트 레포생성
+
 

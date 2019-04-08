@@ -3,7 +3,7 @@
 
 # oEmbed 개요
 - oEmbed는 다른 사이트의 URL을 내장된 표현을 가능하게 하는 Format 입니다.
-- 유저가 Resource 에 해당하는 링크를 입력할 때, 웹사이트들이 Resource를 직접 파싱하지 않고, 내장된 컨텐츠(사진과 비디오같은)를 보여줄 수 있게 하는 간단한 API
+- 유저가 Resource 에 해당하는 링크를 입력할 때, 웹사이트들이 Resource를 직접 파싱하지 않고, 내장된 컨텐츠(사진과 비디오같은)를 보여줄 수 있게 하는 간단한 API.
 - 영향력 있는 서비스들( ex: Youtube, Facebook, Slideshare, WorkPress 등) 이 참여하여 상당히 대중화 되었습니다.
 
 ## oEmbed-react 프로젝트 진행사항

@@ -16,8 +16,8 @@
 공통 : 폴더 구성 완료
 
 client : 
-1.
-2.
+1. next.js , typeScript 적용
+2. now 환경설정 및 배포
 
 server : 
 1. heroku 환경설정
@@ -29,7 +29,10 @@ server :
 ### 2019.04.09
 
 client : 
+1. 메인화면 작업
+2. markdown 기술검토 및 적용
 
 server : 
 1. 게시글 등록 및 해시태그 저장
 2. 게시글 수정
+3. 해시태그 등록 추가

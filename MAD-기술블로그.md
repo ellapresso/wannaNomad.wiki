@@ -39,5 +39,5 @@ server :
 
 ### 2019.04.13 Study
 
-this binding 개념
-prototype
+- this binding 개념
+- prototype

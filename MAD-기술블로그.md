@@ -36,3 +36,8 @@ server :
 1. 게시글 등록 및 해시태그 저장
 2. 게시글 수정
 3. 해시태그 등록 추가
+
+### 2019.04.13 Study
+
+this binding 개념
+prototype

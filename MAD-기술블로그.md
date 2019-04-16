@@ -41,3 +41,16 @@ server :
 
 - this binding 개념
 - prototype
+
+### 2019.04.16
+
+client : 
+1. 글등록 화면 반영
+2. contextAPI 적용 및 반영
+3. post api 적용 및 반영
+4. error page 화면 반영
+
+server : 
+1.
+2. 
+3. 

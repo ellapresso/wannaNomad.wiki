@@ -47,10 +47,16 @@ server :
 client : 
 1. 글등록 화면 반영
 2. contextAPI 적용 및 반영
-3. post api 적용 및 반영
+3. List api 적용 및 반영
 4. error page 화면 반영
 
 server : 
 1.
 2. 
 3. 
+
+### 2019.04.19
+
+client : 
+1. Post api 적용 및 반영
+2. kakao 로그인 작업

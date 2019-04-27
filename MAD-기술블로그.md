@@ -60,3 +60,8 @@ server :
 client : 
 1. Post api 적용 및 반영
 2. kakao 로그인 작업
+
+### 2019.04.25
+
+client : 
+1. like , edit api 적용 및 반영

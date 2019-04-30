@@ -68,6 +68,7 @@ client :
 
 ### 2019.04.30 (2차 범위 논의)
 
+0. refactoring
 1. search : input, tag
 2. chart : hash, like
 3. paging : more... (4개씩)

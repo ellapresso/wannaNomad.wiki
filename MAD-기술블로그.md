@@ -66,6 +66,12 @@ client :
 client : 
 1. like , edit api 적용 및 반영
 
+server : 
+1. like, unlike 
+2. 글 수정시 hashtag 수정,삭제,등록
+3. cors 수정
+4. hashtag rank7
+
 ### 2019.04.30 (2차 범위 논의)
 
 0. refactoring

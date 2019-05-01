@@ -51,15 +51,17 @@ client :
 4. error page 화면 반영
 
 server : 
-1.
-2. 
-3. 
+1. cors 설정
 
 ### 2019.04.19
 
 client : 
 1. Post api 적용 및 반영
 2. kakao 로그인 작업
+
+server : 
+1. kakao 유저 정보 요청 - 닉네임, 이미지
+2. uuid제거
 
 ### 2019.04.25
 

@@ -80,3 +80,11 @@ server :
 1. search : input, tag
 2. chart : hash, like
 3. paging : more... (4개씩)
+
+### 2019.05.02 
+
+client : 
+
+server : 
+1. like 많은순서 글 나열
+2. hashTag 많은 순서 나열

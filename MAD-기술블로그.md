@@ -88,3 +88,4 @@ client :
 server : 
 1. like 많은순서 글 나열
 2. hashTag 많은 순서 나열
+3. 페이징

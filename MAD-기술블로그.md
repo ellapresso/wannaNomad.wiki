@@ -84,7 +84,8 @@ server :
 ### 2019.05.02 
 
 client : 
-
+1. 페이징 처리 
+2. 검색 이벤트 추가
 server : 
 1. like 많은순서 글 나열
 2. hashTag 많은 순서 나열
